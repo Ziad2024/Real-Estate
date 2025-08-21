@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btnleft{
+    @apply flex flex-col justify-center items-center p-5 hover:bg-homeColor transition-all duration-300
+}
